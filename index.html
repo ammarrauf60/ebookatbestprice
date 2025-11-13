@@ -4,191 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="BookNest — your online bookstore for physical and digital books. Explore the best reads, from timeless classics to modern bestsellers.">
-  <title>BookNest | Your Online Book Shop</title>
+  <title>BookNest | Dynamic Products</title>
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
-    }
-
-    body {
-      color: #333;
-      background: #fff;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #2e3a59;
-      color: #fff;
-      text-align: center;
-      padding: 2.5rem 1rem;
-    }
-
-    header h1 {
-      font-size: 2.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      font-size: 1.1rem;
-      opacity: 0.9;
-    }
-
-    nav {
-      background: #fff;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-      display: flex;
-      justify-content: center;
-      padding: 0.75rem;
-    }
-
-    nav a {
-      color: #2e3a59;
-      text-decoration: none;
-      margin: 0 1rem;
-      font-weight: 600;
-      transition: color 0.3s;
-    }
-
-    nav a:hover {
-      color: #ff6f61;
-    }
-
-    section {
-      padding: 3rem 1rem;
-      max-width: 1100px;
-      margin: auto;
-    }
-
-    .hero {
-      background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
-      color: #fff;
-      text-align: center;
-      padding: 5rem 1rem;
-      border-radius: 10px;
-    }
-
-    .hero h2 {
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .hero p {
-      font-size: 1.2rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .btn {
-      background: #ff6f61;
-      color: #fff;
-      padding: 0.8rem 1.5rem;
-      border-radius: 25px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: background 0.3s;
-    }
-
-    .btn:hover {
-      background: #e85a4f;
-    }
-
-    h2.section-title {
-      font-size: 2rem;
-      margin-bottom: 1.5rem;
-      color: #2e3a59;
-      text-align: center;
-    }
-
-    .services, .products, .contact {
-      text-align: center;
-    }
-
-    .service-list, .product-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background: #fff;
-      padding: 1.5rem;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      transition: transform 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-    }
-
-    .card img {
-      width: 100%;
-      border-radius: 10px;
-      margin-bottom: 1rem;
-    }
-
-    .card h3 {
-      color: #2e3a59;
-      margin-bottom: 0.5rem;
-    }
-
-    .card p {
-      font-size: 0.95rem;
-    }
-
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      max-width: 500px;
-      margin: auto;
-      background: #f9f9f9;
-      padding: 2rem;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    }
-
-    input, textarea {
-      padding: 0.8rem;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-      font-size: 1rem;
-      width: 100%;
-    }
-
-    button {
-      background: #ff6f61;
-      color: #fff;
-      padding: 0.8rem;
-      border: none;
-      border-radius: 25px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.3s;
-    }
-
-    button:hover {
-      background: #e85a4f;
-    }
-
-    footer {
-      background: #2e3a59;
-      color: #fff;
-      text-align: center;
-      padding: 1rem;
-      margin-top: 2rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 2rem;
-      }
-      .hero h2 {
-        font-size: 2rem;
-      }
-    }
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+    body { color:#333; line-height:1.6; background:#fff; }
+    header { background:#2e3a59; color:#fff; text-align:center; padding:2rem 1rem; }
+    header h1 { font-size:2.5rem; margin-bottom:0.5rem; }
+    header p { font-size:1.1rem; opacity:0.9; }
+    nav { background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); display:flex; justify-content:center; padding:0.75rem; }
+    nav a { color:#2e3a59; text-decoration:none; margin:0 1rem; font-weight:600; transition:color 0.3s; }
+    nav a:hover { color:#ff6f61; }
+    section { padding:3rem 1rem; max-width:1100px; margin:auto; text-align:center; }
+    h2.section-title { font-size:2rem; margin-bottom:1.5rem; color:#2e3a59; }
+    .product-list { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:1.5rem; }
+    .card { background:#fff; padding:1.5rem; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1); transition:transform 0.3s; }
+    .card:hover { transform:translateY(-5px); }
+    .card img { width:100%; border-radius:10px; margin-bottom:1rem; }
+    .card h3 { color:#2e3a59; margin-bottom:0.5rem; }
+    .card p { font-size:0.95rem; }
+    form { display:flex; flex-direction:column; gap:1rem; max-width:500px; margin:auto; background:#f9f9f9; padding:2rem; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+    input, textarea { padding:0.8rem; border:1px solid #ccc; border-radius:5px; font-size:1rem; width:100%; }
+    button { background:#ff6f61; color:#fff; padding:0.8rem; border:none; border-radius:25px; font-weight:600; cursor:pointer; transition:background 0.3s; }
+    button:hover { background:#e85a4f; }
+    footer { background:#2e3a59; color:#fff; text-align:center; padding:1rem; margin-top:2rem; }
   </style>
 </head>
 <body>
@@ -199,60 +37,14 @@
   </header>
 
   <nav>
-    <a href="#hero">Home</a>
-    <a href="#services">Services</a>
     <a href="#products">Products</a>
     <a href="#contact">Contact</a>
   </nav>
 
-  <section class="hero" id="hero">
-    <h2>Find Your Next Favorite Book</h2>
-    <p>From bestselling novels to digital eBooks — BookNest brings the world of stories to your fingertips.</p>
-    <a href="#products" class="btn">Shop Now</a>
-  </section>
-
-  <section class="services" id="services">
-    <h2 class="section-title">Our Services</h2>
-    <div class="service-list">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=60" alt="Book Delivery">
-        <h3>Fast Delivery</h3>
-        <p>Order your favorite books online and get them delivered to your doorstep quickly and safely.</p>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1589829085413-56c32f1f3df0?auto=format&fit=crop&w=600&q=60" alt="Ebook Downloads">
-        <h3>Instant eBook Downloads</h3>
-        <p>Purchase eBooks with JazzCash, Easypaisa, or Upaisa and download them instantly.</p>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=60" alt="Customer Support">
-        <h3>24/7 Support</h3>
-        <p>Need help choosing a book or making a payment? Our friendly team is always here to assist you.</p>
-      </div>
-    </div>
-  </section>
-
   <section class="products" id="products">
     <h2 class="section-title">Featured Books</h2>
-    <div class="product-list">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=600&q=60" alt="The Alchemist">
-        <h3>The Alchemist</h3>
-        <p>Follow Santiago’s journey of dreams and destiny in Paulo Coelho’s inspiring masterpiece.</p>
-        <p><strong>Price:</strong> Rs. 999 | COD Available</p>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=60" alt="Atomic Habits">
-        <h3>Atomic Habits (eBook)</h3>
-        <p>Transform your life with small habits — Pay via JazzCash, Easypaisa, or Upaisa.</p>
-        <p><strong>Price:</strong> Rs. 299 | Instant Download</p>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=60" alt="Rich Dad Poor Dad">
-        <h3>Rich Dad Poor Dad</h3>
-        <p>Learn the secrets of financial freedom through timeless money lessons.</p>
-        <p><strong>Price:</strong> Rs. 850 | COD Available</p>
-      </div>
+    <div class="product-list" id="product-list">
+      <!-- Products will be injected here by JavaScript -->
     </div>
   </section>
 
@@ -267,8 +59,54 @@
   </section>
 
   <footer>
-    <p>© 2025 BookNest | All Rights Reserved | Designed with ❤️ in Pakistan</p>
+    <p>© 2025 BookNest | All Rights Reserved</p>
   </footer>
+
+  <script>
+    // ✅ JavaScript array of products
+    const products = [
+      {
+        name: "The Alchemist",
+        description: "Follow Santiago’s journey of dreams and destiny in Paulo Coelho’s inspiring masterpiece.",
+        price: "Rs. 999 | COD Available",
+        image: "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=600&q=60"
+      },
+      {
+        name: "Atomic Habits (eBook)",
+        description: "Transform your life with small habits — Pay via JazzCash, Easypaisa, or Upaisa.",
+        price: "Rs. 299 | Instant Download",
+        image: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=60"
+      },
+      {
+        name: "Rich Dad Poor Dad",
+        description: "Learn the secrets of financial freedom through timeless money lessons.",
+        price: "Rs. 850 | COD Available",
+        image: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=60"
+      },
+      {
+        name: "Mindset Mastery (eBook)",
+        description: "Learn the secrets to achieving success and building a winning mindset.",
+        price: "Rs. 349 | Pay via JazzCash, Easypaisa, or Upaisa",
+        image: "https://images.unsplash.com/photo-1523475496153-3b9f1b4a69d1?auto=format&fit=crop&w=600&q=60"
+      }
+    ];
+
+    // ✅ Get the container
+    const productList = document.getElementById('product-list');
+
+    // ✅ Loop through products and inject HTML
+    products.forEach(product => {
+      const productCard = document.createElement('div');
+      productCard.classList.add('card');
+      productCard.innerHTML = `
+        <img src="${product.image}" alt="${product.name}">
+        <h3>${product.name}</h3>
+        <p>${product.description}</p>
+        <p><strong>Price:</strong> ${product.price}</p>
+      `;
+      productList.appendChild(productCard);
+    });
+  </script>
 
 </body>
 </html>
